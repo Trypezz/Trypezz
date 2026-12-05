@@ -35,7 +35,7 @@
 - Going deep into reverse engineering. Currently researching [`Empire Earth - The Art of Conquest`](https://store.steampowered.com/app/254760/Empire_Earth_Gold_Edition/)
 - Creator and Maintainer of
   - **[`Empire Earth - The Art of Conquest Resolution Patcher`](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch)** - (Still needs testers)
-  - **[`Empire Earth Discord Rich Presence`](https://github.com/Trypezz/Empire-Earth-Discord-Rich-Presence)**
+  - **[`Empire Earth Discord Rich Presence`](https://github.com/Trypezz/Empire-Earth-Discord-Rich-Presence)** - (Currently linux only, early release)
 - Currently working on a Gameboy Emulator **[`Gameboy-Emu`](https://github.com/Trypezz/Gameboy-Emu)** just to learn how these things work
 - Making my Arch setup even more autistic than myself [`Dotfiles`](https://github.com/Trypezz/dots)
 - Leveling up system design & C/C++
