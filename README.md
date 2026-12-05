@@ -26,8 +26,8 @@
 
 ### 🛠️ Technologies & Interests
 
-- **Core:** Java · C# · Linux (Arch) & Bash · C/C++ *(currently suffering)*
-- **Deep dives:** Game Development & Custom Engines · Software Architecture · Tasteful over-engineering
+- **Core:** Java · C# · Linux (Arch) & Bash · C/C++ · Ghidra
+- **Deep dives:** Reverse Engineering · Game Development & Custom Engines · Software Architecture · Tasteful over-engineering
 
 <h1></h1>
 
@@ -37,7 +37,7 @@
 - Creator and Maintainer of
   - **[`Empire Earth - The Art of Conquest Resolution Patcher`](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch)** - (Still needs testers)
   - **[`Empire Earth Discord Rich Presence`](https://github.com/Trypezz/Empire-Earth-Discord-Rich-Presence)**
-- Leveling up system design & C/C++ (send help)
+- Leveling up system design & C/C++
 - Making my Arch setup even more autistic than myself [`Dotfiles`](https://github.com/Trypezz/dots)
 - Falling into random 3 AM rabbit holes
 
