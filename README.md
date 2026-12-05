@@ -33,6 +33,7 @@
 
 ### 🌱 Currently exploring
 - Currently working on a Gameboy Emulator **[`Gameboy-Emu`](https://github.com/Trypezz/Gameboy-Emu)** just to learn how these things work
+- Going deep into reverse engineering. Currently researching [`Empire Earth - The Art of Conquest`](https://store.steampowered.com/app/254760/Empire_Earth_Gold_Edition/)
 - Creator and Maintainer of the **[`Empire Earth - The Art of Conquest Resolution Patcher`](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch)** - Still needs testers
 - Leveling up system design & C/C++ (send help)
 - Making my Arch setup even more autistic than myself [`Dotfiles`](https://github.com/Trypezz/dots)
