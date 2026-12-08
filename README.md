@@ -55,14 +55,10 @@
   <h3>Tools & interests</h3>
 </div>
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arch,linux,bash,neovim&theme=dark&perline=4" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=arch,linux,neovim,bash&theme=dark&perline=4" />
   <img alt="Ghidra" src="assets/ghidra-icon.svg" width="48" height="48" style="margin-left: 6px;">
   <br>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,c,cpp,cs&theme=dark&perline=4" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,c,cpp,cs,lua&theme=dark&perline=5" />
   <br>
   <sub>Reverse Engineering · Game Dev & Custom Engines · Software Architecture · Tasteful over-engineering</sub>
 </div>
