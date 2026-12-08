@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=200&color=81A1C1&center=true&vCenter=true&width=500&lines=Wannabe+Programmer;Arch+enjoyer+(btw);Reverse+Engineering;Making+things+that+feel+right;Falling+into+3+AM+rabbit+holes" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=200&color=81A1C1&center=true&vCenter=true&width=500&lines=Wannabe+Programmer;Arch+enjoyer+(btw);Reverse+Engineering;Making+things+that+feel+right;Falling+into+3+AM+rabbit+holes;Videogame+Enthusiast" alt="Typing SVG" />
   </a>
   <br>
   <i>Because you never really "finish" learning —<br>
