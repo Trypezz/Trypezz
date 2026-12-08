@@ -2,53 +2,77 @@
   <h1>Hey, I'm <strong>Trypezz</strong> 👾</h1>
 </div>
 
-<img align="right" height="180" src="https://i.imageupload.app/23e342bdd0d9ae80bbaa.gif" />
 <div align="center">
-  <br><br>
-  <strong>Wannabe Programmer | Arch enjoyer (btw) | Video Game Enthusiast</strong><br>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&pause=200&color=81A1C1&center=true&vCenter=true&width=500&lines=Wannabe+Programmer;Arch+enjoyer+(btw);Reverse+Engineering;Making+things+that+feel+right;Falling+into+3+AM+rabbit+holes" alt="Typing SVG" />
+  </a>
+  <br>
   <i>Because you never really "finish" learning —<br>
-  and pretending otherwise is just lying to yourself.</i><br><br>
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Trypezz.Trypezz&"  />
+  and pretending otherwise is just lying to yourself.</i>
+  <br><br>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Trypezz.Trypezz&left_text=Profile%20Views&right_color=%2381A1C1&logo=github&radius=5&height=20" alt="visitor badge"/>
+  <br>
+  <img src="https://api.statusbadges.me/badge/status/411575050475405312?style=flat-square" alt="status" />
+  &nbsp;
+  <img src="https://api.statusbadges.me/badge/playing/411575050475405312" alt="playing" />
+  &nbsp;
+  <a href="https://api.statusbadges.me/openspotify/411575050475405312">
+    <img src="https://api.statusbadges.me/badge/spotify/411575050475405312" alt="spotify" />
+  </a>
 </div>
-<br clear="right" />
 
-<h1></h1>
+<br>
 
-### 🎮 Who I am
+<table>
+  <tr>
+    <th width="50%" align="left">Who I am</th>
+    <th width="50%" align="left">Currently exploring</th>
+  </tr>
+  <tr>
+    <td valign="top" style="padding: 12px 16px;">
 
-- Video game enthusiast who romanticizes well-designed systems (Game Design, Systems, Gameplay Mechanics)
-- Arch Linux devotee (btw) — my rice is my personality at this point
-- Obsessed with **internal logic** and consistency
-- Superficial solutions physically pain me. If it *feels* wrong, I'll rewrite it.
-- Professional overthinker. Depth over convenience.
+- I romanticize well-designed systems. If something _feels_ wrong, I usually rewrite it.
+- Superficial solutions physically pain me. Arch Linux is my daily driver (btw).
+- Professional overthinker → depth over convenience.
 
-<h1></h1>
+    </td>
+    <td valign="top" style="padding: 12px 50px;">
 
-### 🛠️ Technologies & Interests
+- Reverse engineering Empire Earth AoC <br>
+  → [Resolution Patcher](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch) (needs testers)<br>
+  → [Discord Rich Presence](https://github.com/Trypezz/Empire-Earth-Discord-Rich-Presence) (Linux only)
+- [Gameboy Emulator](https://github.com/Trypezz/Gameboy-Emu) in C++ (learning project)
+- Making my [Arch + Hyprland setup](https://github.com/Trypezz/dots) even more autistic than myself
 
-- **Core:** Java · C# · Linux (Arch) & Bash · C/C++ · Ghidra
-- **Deep dives:** Reverse Engineering · Game Development & Custom Engines · Software Architecture · Tasteful over-engineering
+    </td>
+  </tr>
 
-<h1></h1>
-
-### 🌱 Currently exploring
-- Going deep into reverse engineering. Currently researching [`Empire Earth - The Art of Conquest`](https://store.steampowered.com/app/254760/Empire_Earth_Gold_Edition/)
-- Creator and Maintainer of
-  - **[`Empire Earth - The Art of Conquest Resolution Patcher`](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch)** - (Still needs testers)
-  - **[`Empire Earth Discord Rich Presence`](https://github.com/Trypezz/Empire-Earth-Discord-Rich-Presence)** - (Currently linux only, early release)
-- Currently working on a Gameboy Emulator **[`Gameboy-Emu`](https://github.com/Trypezz/Gameboy-Emu)** just to learn how these things work
-- Making my Arch setup even more autistic than myself [`Dotfiles`](https://github.com/Trypezz/dots)
-- Leveling up system design & C/C++
-- Falling into random 3 AM rabbit holes
-
-<h1></h1>
+</table>
 
 <div align="center">
-<h3>💬 Let's connect 💬</h3>
+  <h3>Tools & interests</h3>
+</div>
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=arch,linux,bash,neovim&theme=dark&perline=4" />
+  </a>
+  <img alt="Ghidra" src="assets/ghidra-icon.svg" width="48" height="48" style="margin-left: 6px;">
+  <br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=java,c,cpp,cs&theme=dark&perline=4" />
+  </a>
+  <br>
+  <sub>Reverse Engineering · Game Dev & Custom Engines · Software Architecture · Tasteful over-engineering</sub>
+</div>
 
-  Discord: [`Trypezz`](https://discord.com/users/411575050475405312)<br>
+<br>
+
+<div align="center">
+  <h3>💬 Let's connect 💬</h3>
+  <a href="https://discord.com/users/411575050475405312">
+    <img src="https://img.shields.io/badge/Discord-Trypezz-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <br><br>
   Feel free to open an issue on any of my repos — I don't bite (most of the time).<br>
   Just don't ask why 90% of my side projects are abandoned...
 </div>
-
-<h1></h1>
