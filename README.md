@@ -29,24 +29,26 @@
     <th width="50%" align="left">Currently exploring</th>
   </tr>
   <tr>
-    <td valign="top" style="padding: 12px 16px;">
+    <td valign="top">
+&nbsp;<br>
 
 - I romanticize well-designed systems. If something _feels_ wrong, I usually rewrite it.
 - Superficial solutions physically pain me. Arch Linux is my daily driver (btw).
-- Professional overthinker → depth over convenience.
+- Professional overthinker — depth over convenience.
 
+&nbsp;
     </td>
-    <td valign="top" style="padding: 12px 50px;">
+    <td valign="top">
 
-- Reverse engineering Empire Earth AoC <br>
+- Reverse engineering Empire Earth AoC  
   → [Resolution Patcher](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch) (needs testers)<br>
   → [Discord Rich Presence](https://github.com/Trypezz/Empire-Earth-Discord-Rich-Presence) (Linux only)
 - [Gameboy Emulator](https://github.com/Trypezz/Gameboy-Emu) in C++ (learning project)
 - Making my [Arch + Hyprland setup](https://github.com/Trypezz/dots) even more autistic than myself
 
+&nbsp;
     </td>
   </tr>
-
 </table>
 
 <div align="center">
