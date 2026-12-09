@@ -32,6 +32,7 @@
     <td valign="top">
 &nbsp;<br>
 
+- Software Engineer at ***`REDACTED`*** since ***`REDACTED`***
 - I romanticize well-designed systems. If something _feels_ wrong, I usually rewrite it.
 - Superficial solutions physically pain me. Arch Linux is my daily driver (btw).
 - Professional overthinker — depth over convenience.
