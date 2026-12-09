@@ -42,8 +42,8 @@
     <td valign="top">
 
 - Reverse engineering Empire Earth AoC  
-  → [Resolution Patcher](https://github.com/Trypezz/Empire-Earth-AoC-resolution-patch) (needs testers)<br>
-  → [Discord Rich Presence](https://github.com/Trypezz/Empire-Earth-Discord-Rich-Presence) (Linux only)
+  → [Resolution Patcher](https://github.com/Trypezz/EE-AoC-resolution-patch) (needs testers)<br>
+  → [Discord Rich Presence](https://github.com/Trypezz/EE-Discord-Rich-Presence) (Linux only)
 - [Gameboy Emulator](https://github.com/Trypezz/Gameboy-Emu) in C++ (learning project)
 - Making my [Arch + Hyprland setup](https://github.com/Trypezz/dots) even more autistic than myself
 
